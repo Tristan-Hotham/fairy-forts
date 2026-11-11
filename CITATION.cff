@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "Did Fairy Belief Protect Ireland's Ringforts? Ringforts and Other Earthworks on the Ordnance Survey Maps and in the Sites and Monuments Record"
+type: dataset
+authors:
+  - family-names: Hotham
+    given-names: Tristan
+    orcid: "https://orcid.org/0000-0003-4931-9349"
+    affiliation: "Independent researcher"
+doi: "10.5281/zenodo.23691874"
+url: "https://maps.tristanhotham.com/fairy-forts/"
+repository-code: "https://github.com/Tristan-Hotham/fairy-forts"
+license: CC-BY-4.0
+keywords:
+  - "ringforts"
+  - "fairy forts"
+  - "Ireland"
+  - "archaeological heritage"
+  - "monument survival"
+  - "Ordnance Survey"
+  - "Sites and Monuments Record"
+  - "folklore"
+  - "historical GIS"
+  - "open data"
