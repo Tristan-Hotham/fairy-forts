@@ -87,3 +87,5 @@ I wrote the text, with drafting and editing assistance from Claude (Anthropic), 
 The county area table is adapted from Wikipedia contributors under CC BY-SA 4.0. Keep that credit and licence with the adapted table. The National Monuments Service records have their own CC BY 4.0 attribution. [Original county table](https://en.wikipedia.org/wiki/List_of_Irish_counties_by_area).
 
 For data/county_areas.csv retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) and the [article history](https://en.wikipedia.org/w/index.php?title=List_of_Irish_counties_by_area&action=history). The figures were extracted and reformatted for analysis.
+
+[File-specific terms and current download](REUSE.md)
