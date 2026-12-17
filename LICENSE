@@ -3,8 +3,7 @@ MIT License
 Copyright (c) 2026 Tristan Hotham
 
 This licence applies to the code in the code/ folder and the scripts in index.html.
-The data in data/ and the text of the page are licensed separately under
-CC BY 4.0 (see README.md).
+My own text and analysis are CC BY 4.0. Third-party terms are listed in README.md.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -23,3 +22,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Third-party material
+
+The county area table is adapted from Wikipedia contributors under CC BY-SA 4.0. Keep that credit and licence with the adapted table. The National Monuments Service records have their own CC BY 4.0 attribution. Original county table — https://en.wikipedia.org/wiki/List_of_Irish_counties_by_area

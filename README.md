@@ -74,10 +74,16 @@ Inputs: the SMR open data as JSON (`ireland_smr_all.json.gz`, set its path with 
 - OS Open Names: Ordnance Survey, Open Government Licence v3.0. Contains OS data © Crown copyright and database right 2026.
 - Base map tiles on the page: © Esri, HERE, Garmin, © OpenStreetMap contributors, and the GIS user community.
 
-The derived data (`data/`) and the page text are released under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The code (`code/`) is released under the MIT licence (see `LICENSE`).
+My text and original analysis are released under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The code (`code/`) is released under the MIT licence (see `LICENSE`).
 
 ## Citation
 
 Hotham, T. (2026) *Did fairy belief protect Ireland's ringforts? Survival of ringforts and other earthworks in the Sites and Monuments Record.* Zenodo. https://doi.org/10.5281/zenodo.23691874
 
 I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.
+
+## County areas
+
+The county area table is adapted from Wikipedia contributors under CC BY-SA 4.0. Keep that credit and licence with the adapted table. The National Monuments Service records have their own CC BY 4.0 attribution. [Original county table](https://en.wikipedia.org/wiki/List_of_Irish_counties_by_area).
+
+For data/county_areas.csv retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) and the [article history](https://en.wikipedia.org/w/index.php?title=List_of_Irish_counties_by_area&action=history). The figures were extracted and reformatted for analysis.
